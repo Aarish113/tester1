@@ -950,6 +950,7 @@ function playerColor(S, p) {
 const localCharge = { type: null, startedAt: 0 };
 
 function getLocalKickState(me) {
+  const k = input.keys;
   const passHeld = !!((settings.controlMode !== 'mouse' || touchInput.active ? k.Space : false) || touchInput.passDown || input.mousePassDown);
   const shotHeld = !!(input.mouseDown || touchInput.shootDown);
   const now = performance.now();
