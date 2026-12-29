@@ -350,6 +350,8 @@ function screenDeltaToLocal(dx, dy) {
   };
 }
 
+let pitchCache = null;
+
 function resize() {
   view.isMobile = detectMobileDevice();
   touchInput.active = isTouchControlsEnabled();
@@ -823,8 +825,6 @@ function roundRectPath(x, y, w, h, r) {
   ctx.arcTo(x, y, x + w, y, rr);
   ctx.closePath();
 }
-
-let pitchCache = null;
 
 function ensurePitchCache() {
   if (pitchCache) return pitchCache;
